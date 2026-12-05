@@ -4,6 +4,8 @@ A [Home Assistant](https://www.home-assistant.io/) Lovelace card for the **Xiaom
 "liquid glass" look of the [Glass TV Remote Card](https://github.com/xT4nk/HA-TV-Remote-Card).
 One `entity:` is enough: the card finds the robot's other entities by itself.
 
+![X20+ Vacuum Card](docs/screenshot.png)
+
 ## Features
 - **State** of the robot and of its base: cleaning, returning, washing the mop, drying it (minutes left),
   charging; battery from the robot's battery sensor.

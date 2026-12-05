@@ -15,4 +15,4 @@ jobs:
         with:
           node-version: 22
       - run: node --check x20-vacuum-card.js
-      - run: node --test tests/
+      - run: node --test tests/*.test.mjs
