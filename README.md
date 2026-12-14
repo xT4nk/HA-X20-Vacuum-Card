@@ -28,8 +28,13 @@ One `entity:` is enough: the card finds the robot's other entities by itself.
   under `entities:`.
 
 ## Installation
-**HACS** (custom repository): HACS → ⋮ → *Custom repositories* → this repository's URL, type *Dashboard* →
-install *X20+ Vacuum Card* → reload the browser.
+**HACS** (recommended): open HACS (on Home Assistant 2026.11 and later, the *Marketplace*), search for
+*X20+ Vacuum Card*, install it, then reload the browser. Or open it in HACS directly:
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=xT4nk&repository=HA-X20-Vacuum-Card&category=plugin)
+
+**HACS, custom repository** (if the search does not find it): HACS → ⋮ → *Custom repositories* →
+this repository's URL, type *Dashboard* → install *X20+ Vacuum Card* → reload the browser.
 
 **Manual**: copy `x20-vacuum-card.js` to `/config/www/`, then *Settings → Dashboards → ⋮ → Resources → Add*:
 URL `/local/x20-vacuum-card.js`, type *JavaScript module*.
